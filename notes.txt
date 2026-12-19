@@ -1,0 +1,125 @@
+18:30 Thursday the 3rd of December 2026
+Teacher: Eddie Davis 
+School:PC Professor Boca Raton
+---------------------------------------------
+I already got my Sec+ last year, I'm taking my Linux+ class with Richard Medel in the evening
+while I am studying for my CCNA during the day. 
+
+So I'm mainly taking notes on my Linux+, but in the background when I'm done with the notes in my 
+Linux+ I listen into the Security+ class and here is where I will keep the notes and the stuff
+I learn from teh class.
+-----------------------------------------------
+December 3rd 2026 Classs
+
+Birthday Attacks
+
+
+--------------------------------------------
+
+Anecdotes
+
+Password attack
+
+Password spraying 
+
+Low Orbit Ion Cannon
+DOS = Denial Of Service 
+
+Harden SSH on a linux server
+
+Getting started with Cybersercurity offensvive tools
+
+YUM = Yellowdog Updater Modified
+
+--------------------------------------------
+December 7th
+
+Servers 
+Active vs Passive 
+Inline vs Tap/Monitor 
+
+
+------------------------------------------
+December 8th 
+
+IPsec
+SSL = Secure Socket Layer
+
+Confidential or Proprietary
+Sensitive
+Public Data
+Resticted Data BAA = Business Assocaite Agreement Van Eck Hacking
+Faraday Cage
+---------------------
+9th December 
+
+Kevin Mitnik
+
+Giginio Ochoa 
+
+Blackfiles HD
+
+lpoptions -d prin
+
+WEP  = 
+WPA  = Wifi Protected Access, interim, a bandid until WPA2
+WPA2 = Uses AES and CCMP, has KRACK vulnerability 
+WPA3 = Released in 2018, mosst secure.
+SAE = Simoultenous authenticatino of equals 
+
+XSS = Cross Site Scripting 
+SQL Injection 
+CSRF = Cross Site Request Forgary 
+
+--------------------------
+Monday the 14th of December 2026
+
+SCAP = Security Content Automation Protocol
+
+NGFW = Next Generation Firewall
+
+IPS = Intrusion Prevention System
+
+NIST = National Insitute --- ----
+
+SELinux = Security-Enhanced Linux = Created
+by Red Hat and NSA
+
+SELinux Mode
+Enforcing
+Permissive 
+Disabled
+
+RBAC = Role Based Access Control
+
+Seucre Protocls 448
+
+FTP = File Transfer Protocl = Port 20
+SFTP = Secure File Trasfer Protocl = Run on top of SSH, not compatible with FTP and FTPS 
+FTPS = Uses TLS
+
+--------------------------------------
+Tuesday the 14th of December 2026
+
+Chapter 19: Implementing and Maintaing Identity and Access Managment.
+
+Provisioning/ De-Provishioing User Accounts
+
+rwx 
+
+-----------------------------------------
+Wednsday the 15th of December 2026
+
+SAML     = 
+SSO      =
+OAUTH    =
+Kerberos = 3 points of security. Authentication
+KDC = Key Distribution Center
+
+
+DAC = Discrecentary Acces Control
+MAC = Mandatory Access Control = System sets the rules, military
+RBAC = Role Based Access Control = Based on your role 
+ABAC = Atttribute Access Control = Multiple factors 
+
+MFA = Multi Factor Authentication
