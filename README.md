@@ -1,8 +1,11 @@
 Peace peace! I hope you are well. I'm making this repo as a oasis for all those studying for their CompTIA Security+
 
-I got my CompTIA Security+ in September 2025 <br> https://www.credly.com/earner/earned/badge/003ece2d-7add-43d3-a7cb-0bec3f1d7363
+I got my CompTIA Security+ in September 2025 <br> 
+https://www.credly.com/earner/earned/badge/003ece2d-7add-43d3-a7cb-0bec3f1d7363 <br>
+https://www.linkedin.com/feed/update/urn:li:activity:7368726075000004608/
 
-My training with Diversity Cyber Council is what helped me prepare for the Sec+ <br> https://diversitycybercouncil.com/
+My training with Diversity Cyber Council is what helped me prepare for the Sec+ <br> 
+https://diversitycybercouncil.com/
 
 Outside of that watch this at 2x speed and take notes. <br>
 https://www.youtube.com/watch?v=_AadMC3mzSk
