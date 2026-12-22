@@ -123,3 +123,12 @@ RBAC = Role Based Access Control = Based on your role
 ABAC = Atttribute Access Control = Multiple factors 
 
 MFA = Multi Factor Authentication
+
+---------------------------------
+Monday the 21st of December 2026
+
+
+
+$sudo journalctl -500 | grep Failed 
+
+
